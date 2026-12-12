@@ -1,6 +1,6 @@
 <div align="center">
 
-![Raj Ravindra Chavan](hero-poster.svg)
+![Raj Ravindra Chavan](hero-v2.svg)
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-E10600?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raj-chavan-71682a247/)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-BIT--RAJ.TECH-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bit-raj.tech)
